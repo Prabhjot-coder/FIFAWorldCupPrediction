@@ -1,0 +1,22 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+appsettings.Production.json
+appsettings.Development.json
+
+# Claude Code session data
+.claude/
+
+# Node
+node_modules/
+dist/
+.env
+.env.local
+
+# Misc
+.DS_Store
+Thumbs.db
+*.log
